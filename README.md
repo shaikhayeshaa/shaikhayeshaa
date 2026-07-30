@@ -14,7 +14,7 @@
 
 ## About Me
 
-I am a **Flutter Developer with 1+ year of professional experience** building and maintaining scalable applications for **mobile, web, and desktop** platforms.
+I am a **Flutter Developer with 1.5+ year of professional experience** building and maintaining scalable applications for **mobile, web, and desktop** platforms.
 
 I work with Flutter architecture, state management, REST API integration, Firebase, local storage, responsive UI development, performance optimization, and production-level debugging. Alongside mobile development, I am expanding my backend skills with **JavaScript, Node.js, Express.js, MongoDB, and REST API development**.
 
@@ -37,49 +37,8 @@ I am currently learning and building with:
 - Authentication and authorization
 - Middleware, validation, and centralized error handling
 - Postman-based API testing
-- Connecting Flutter applications with custom backend services
 
 My immediate goal is to combine my Flutter experience with backend engineering to build complete, secure, and scalable applications.
-
----
-
-## Professional Experience
-
-| Role | Organization | Focus |
-|---|---|---|
-| **In-Charge Flutter Developer** | FF Steel | Enterprise mobile, desktop, and web applications |
-| **Project-Based Flutter Developer** | Walso Solutions | Scalable features for the PawPets social-media application |
-| **Flutter Intern** | EncoderBytes Pvt Ltd | Firebase, REST APIs, MVVM, Provider, and responsive UI |
-
----
-
-## Selected Project Experience
-
-### FF Galaxy — Enterprise HRMS & Operations Application
-Developed and enhanced workflow-driven enterprise modules including store issuance, fuel management, incident reporting, procurement, probation, approvals, and other employee operations.
-
-**Stack:** Flutter, Dart, Provider, REST APIs, MVC, Feature-Based Architecture
-
-### PawPets — Pet Social Media Application
-Built core social-media features including multiple pet profiles, posts, stories, feeds, media sharing, messaging, and real-time communication.
-
-**Stack:** Flutter, Dart, Firebase, WebSockets, Provider, FFmpeg, REST APIs
-
-### Scrapia — Logistics & Scrap Tracking Application
-Developed and revamped dispatch, tracking, arrival, and port-to-facility workflows while improving state management, reliability, UI, and maintainability.
-
-**Stack:** Flutter, Dart, Provider, Riverpod, Modular MVC Architecture
-
-### FreightX — Transporter Web Application
-Worked on UI redesign, bug fixing, feature enhancements, and maintenance for a Flutter-based freight and transporter web application.
-
-**Stack:** Flutter Web, Dart, GetX, MVC Architecture
-
-### Additional Projects
-- **Nazaria** — Social platform for creatives
-- **PETIVERSE** — Pet-owner community application with Gemini API
-- **AI Image Generator** — Prompt-based image generation application
-- **Learning Management System** — Attendance, assignments, notes, and educational workflows
 
 ---
 
@@ -121,20 +80,6 @@ Worked on UI redesign, bug fixing, feature enhancements, and maintenance for a F
 ![Hive](https://img.shields.io/badge/Hive-Local%20Storage-F7B93E?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-Local%20Database-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Shared Preferences](https://img.shields.io/badge/Shared%20Preferences-Local%20Storage-5C2D91?style=flat-square)
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shaikhayeshaa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ayesha's GitHub statistics" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikhayeshaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Ayesha's most used languages" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=shaikhayeshaa&theme=tokyonight&hide_border=true" alt="Ayesha's GitHub contribution streak" />
-
-</div>
 
 ---
 
